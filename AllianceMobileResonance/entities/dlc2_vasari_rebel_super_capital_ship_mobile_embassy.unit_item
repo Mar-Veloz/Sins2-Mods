@@ -14,6 +14,9 @@
     "required_unit_tags": [
         "super_capital_ship"
     ],
+    "required_item_access_tags": [
+        "vasari_rebel_super_capital_ship"
+    ],
     "max_count_on_unit": 1,
     "build_group_id": "utility",
     "player_modifiers":
